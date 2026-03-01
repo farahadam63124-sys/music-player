@@ -126,13 +126,6 @@ controller.up.onEvent(ControllerButtonEvent.Pressed, function () {
 controller.B.onEvent(ControllerButtonEvent.Pressed, function () {
     music.stopAllSounds()
 })
-controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
-    music.play(thisSong, music.PlaybackMode.LoopingInBackground)
-    if (thisSong) {
-        music.play(thisSong, music.PlaybackMode.LoopingInBackground)
-    }
-    music.stopAllSounds()
-})
 controller.left.onEvent(ControllerButtonEvent.Pressed, function () {
     thisSong = music.createSong(assets.song`meow`)
     scene.setBackgroundImage(img`
